@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hwankatarinabluu.github.io/yearend-tax-2026/sitemap.xml
