@@ -7,11 +7,61 @@
   <meta name="description" content="2026년 귀속 자녀 수별 상향 한도 반영! 총급여 25% 문턱, 신용카드 vs 체크카드 12월 최적 결제 전략, 연금저축·IRP 막판 납입 확정 환급액을 10초 만에 계산하세요." />
   <link rel="canonical" href="https://hwankatarinabluu.github.io/yearend-tax-2026/" />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="Picknote Lab 무료 계산기" />
   <meta property="og:title" content="2026 연말정산 12월 막판 10초 계산기 (체크카드 전환 · 연금저축 환급)" />
   <meta property="og:description" content="2026년 자녀 수별 카드 한도 상향 반영! 지금부터 체크카드 써야 할지, 12/31 전 연금저축·IRP 얼마 채워야 최대 환급인지 10초 만에 계산합니다." />
   <meta property="og:url" content="https://hwankatarinabluu.github.io/yearend-tax-2026/" />
   <meta property="og:image" content="https://hwankatarinabluu.github.io/yearend-tax-2026/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="2026 연말정산 카드 공제·연금저축 환급 10초 계산기" />
+  <meta name="twitter:description" content="총급여 25% 문턱, 체크카드 전환 타이밍, 연금저축·IRP 최대 148.5만 원 확정 환급액을 10초 만에 확인하세요." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "2026 연말정산 카드 공제·연금저축 환급 10초 계산기",
+        "url": "https://hwankatarinabluu.github.io/yearend-tax-2026/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "inLanguage": "ko-KR",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+        "description": "2026년 귀속 자녀 수별 카드 공제 한도 상향, 총급여 25% 문턱, 체크카드 전환 효과 및 연금저축·IRP 세액공제 환급액을 브라우저에서 즉시 계산합니다."
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "신용카드와 체크카드는 언제 전환하는 게 가장 유리한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "세법상 총급여의 25% 공제 문턱까지는 신용카드 사용액이 먼저 차감됩니다. 누적 지출이 총급여의 25%를 넘긴 시점부터 체크카드·현금영수증(공제율 30%)을 사용하면 신용카드(15%) 대비 두 배의 소득공제를 받을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2026년 자녀 수별 카드 소득공제 기본 한도는 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "총급여 7,000만 원 이하 기준으로 무자녀 300만 원, 자녀 1명 350만 원, 자녀 2명 이상 400만 원까지 기본 한도가 적용됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "연금저축과 IRP 세액공제 최대 환급액은 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "연금저축(최대 600만 원)과 IRP를 합산해 연 900만 원까지 세액공제가 가능합니다. 총급여 5,500만 원 이하는 16.5%(최대 148.5만 원), 초과는 13.2%(최대 118.8만 원)를 환급받습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f6f7f9;
@@ -382,8 +432,59 @@
       font-weight: 800;
       color: var(--primary);
     }
+    .cross-bar {
+      margin-top: 28px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .cross-bar h2 {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .cross-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 560px) {
+      .cross-grid { grid-template-columns: 1fr; }
+    }
+    .cross-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--ink);
+      background: #f9fafb;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .cross-link:hover {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .ftc-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--subtle);
+      background: #f9fafb;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 13px;
+      line-height: 1.6;
+    }
     footer {
-      margin-top: 40px;
+      margin-top: 28px;
       padding-top: 20px;
       border-top: 1px solid var(--line);
       font-size: 12px;
@@ -403,6 +504,8 @@
       font-weight: 700;
       display: none;
       z-index: 99;
+      max-width: calc(100vw - 32px);
+      text-align: center;
     }
     @media (prefers-reduced-motion: reduce) {
       .bar-fill, .guide-card { transition: none; }
@@ -573,110 +676,74 @@
 
         <ul id="actionList" class="action-list"></ul>
 
-        <button type="button" class="btn-primary" onclick="copySummary()">내 연말정산 결과 요약 복사하기 (카톡·메모용)</button>
+        <button type="button" class="btn-primary" onclick="copySummary()">계산 결과 복사해서 공유하기</button>
       </section>
     </div>
 
-    <!-- 유기적 수익 연결 섹션 (실제 발행 블로그 6편 + 쿠팡파트너스 연결) -->
-    <section class="guide-section" aria-label="12월 절약 및 연말 추천 가이드">
-      <h2>연말 지출·선물 줄여주는 2026 실전 비교 가이드</h2>
-      <p class="sub">12월 결제 전 스펙·전기세·가격을 한눈에 비교한 실전 정리글입니다.</p>
+    <!-- 실측 비교표 추천 섹션 -->
+    <section class="guide-section" aria-label="실측 비교표 추천 (최신 공식몰 할인)">
+      <h2>실측 비교표 추천 (최신 공식몰 할인)</h2>
+      <p class="sub">12월 연말 선물·대형가전 결제 전 공식몰 할인가와 스펙을 한눈에 비교하세요.</p>
 
       <div class="guide-grid">
-        <a class="guide-card" href="https://blog.naver.com/endy619/224506942724" target="_blank" rel="noopener">
+        <a class="guide-card" href="https://blog.naver.com/endy619/224509904453" target="_blank" rel="noopener">
           <div>
-            <span class="g-pill">난방비 절약</span>
-            <h3>전기세 덜 나오는 저전력 카본히터 3종 실측 비교</h3>
-            <p>200W~1000W 월 예상 전기세 계산표와 2000W 오방난로 누진세 경고 정리.</p>
+            <span class="g-pill">연말 선물 41~46%↓</span>
+            <h3>브라운 전기면도기 시리즈9 PRO Plus 9665cc vs 9566cc</h3>
+            <p>남편·아빠 연말 선물 1순위! 리뷰 8,300+ 울트라 씬 39.9만 vs 크롬 34.9만 비교.</p>
           </div>
-          <span class="g-cta">비교표 보기 →</span>
+          <span class="g-cta">할인 비교표 보기 →</span>
         </a>
 
-        <a class="guide-card" href="https://blog.naver.com/endy619/224506974425" target="_blank" rel="noopener">
+        <a class="guide-card" href="https://blog.naver.com/endy619/224509905569" target="_blank" rel="noopener">
           <div>
-            <span class="g-pill">프리미엄 가전</span>
-            <h3>삼성 비스포크 AI콤보 25kg·18kg 실사용 장단점·전기세</h3>
-            <p>리뷰 7,500건 기반 WD80H25BHY vs BHB 비교, 워시타워 차이와 설치 체크.</p>
+            <span class="g-pill">연말 선물 26%↓</span>
+            <h3>동아제약 오쏘몰 이뮨 30일분 + 7일분 증정 선물세트</h3>
+            <p>리뷰 10만+ 직장인·부모님 연말 건강선물 공식몰 슈퍼적립 구성·쇼핑백 비교.</p>
           </div>
-          <span class="g-cta">장단점 보기 →</span>
+          <span class="g-cta">선물 구성 보기 →</span>
         </a>
 
-        <a class="guide-card" href="https://blog.naver.com/endy619/224506977623" target="_blank" rel="noopener">
+        <a class="guide-card" href="https://blog.naver.com/endy619/224507080405" target="_blank" rel="noopener">
           <div>
-            <span class="g-pill">생활가전</span>
-            <h3>손목 편한 샤크 무선청소기 부스트+ vs STD+ 비교</h3>
-            <p>1.7kg 초경량 + 자동 먼지 비움! 39만 원대 vs 72만 원대 진짜 차이 총정리.</p>
+            <span class="g-pill">애플 공식 10%↓</span>
+            <h3>애플 에어팟 프로 3 (MFHP4KH/A) 리뷰 1.7만 건·할인가</h3>
+            <p>가품 피하는 공식 브랜드스토어 332,100원 정품 구매 기준 &amp; 아즈라 이어팁.</p>
           </div>
-          <span class="g-cta">스펙 비교 →</span>
+          <span class="g-cta">할인 정보 보기 →</span>
+        </a>
+
+        <a class="guide-card" href="https://blog.naver.com/endy619/224507259100" target="_blank" rel="noopener">
+          <div>
+            <span class="g-pill">부모님 효도 선물</span>
+            <h3>바디프랜드 팔콘i vs 코지마 4D 아르코 안마의자 비교</h3>
+            <p>AS 5년·설치 공간·실결제 체감가까지 180~230만 원대 안마의자 핵심 비교.</p>
+          </div>
+          <span class="g-cta">스펙 비교 보기 →</span>
         </a>
 
         <a class="guide-card" href="https://blog.naver.com/endy619/224506944118" target="_blank" rel="noopener">
           <div>
             <span class="g-pill">크리스마스 선물</span>
-            <h3>2026 여자친구·와이프 10만 원대 선물 실패 없는 TOP 3</h3>
-            <p>조 말론·이솝·탬버린즈 호불호 없는 시그니처 향과 홀리데이 포장 팁.</p>
+            <h3>여자친구·와이프 10만 원대 선물 실패 없는 TOP 3</h3>
+            <p>조 말론·이솝 시그니처 향 비교와 연말 홀리데이 선물 포장 팁 정리.</p>
           </div>
           <span class="g-cta">선물 추천 보기 →</span>
         </a>
 
         <a class="guide-card" href="https://blog.naver.com/endy619/224506976955" target="_blank" rel="noopener">
           <div>
-            <span class="g-pill">부모님 선물</span>
-            <h3>50~60대 어머니·장모님 10만 원대 선물: 더후 공진향 비교</h3>
-            <p>리뷰 1,006건 평점 4.88 탄력 2종 세트 vs 아이크림 상황별 선택 가이드.</p>
+            <span class="g-pill">어머니 선물</span>
+            <h3>50~60대 어머니·장모님 선물: 더후 공진향 2종 비교</h3>
+            <p>탄력 2종 세트(13.3만) vs 아이크림(10.9만) 연령대·피부 타입별 선택 가이드.</p>
           </div>
           <span class="g-cta">구성 비교 보기 →</span>
-        </a>
-
-        <a class="guide-card" href="https://blog.naver.com/endy619/224506946664" target="_blank" rel="noopener">
-          <div>
-            <span class="g-pill">겨울방학 여행</span>
-            <h3>후쿠오카 가족여행 4성급 호텔 4곳 위치·대욕장·조식 비교</h3>
-            <p>미쓰이가든 기온·크로스라이프·더베이직스·미야코 하카타 1초 선택표.</p>
-          </div>
-          <span class="g-cta">호텔 비교 보기 →</span>
-        </a>
-
-        <a class="guide-card" href="https://blog.naver.com/endy619/224507080405" target="_blank" rel="noopener">
-          <div>
-            <span class="g-pill">애플 공식 10%↓</span>
-            <h3>애플 에어팟 프로 3 (MFHP4KH/A) 리뷰 1.7만 건·할인가·이어팁</h3>
-            <p>가품 피하는 공식 브랜드스토어 332,100원 정품 구매 기준 &amp; 아즈라 이어팁.</p>
-          </div>
-          <span class="g-cta">할인 정보 보기 →</span>
-        </a>
-
-        <a class="guide-card" href="https://blog.naver.com/endy619/224507081153" target="_blank" rel="noopener">
-          <div>
-            <span class="g-pill">로보락 46%↓</span>
-            <h3>로보락 Qrevo Curv 2 Flow (79만) vs L Pro (65만) 비교</h3>
-            <p>고온 물걸레 세척·건조·자동집진 18,500Pa 올인원 로봇청소기 2종 비교.</p>
-          </div>
-          <span class="g-cta">스펙 비교 보기 →</span>
-        </a>
-
-        <a class="guide-card" href="https://blog.naver.com/endy619/224507082095" target="_blank" rel="noopener">
-          <div>
-            <span class="g-pill">겨울 위생가전</span>
-            <h3>세척 편한 올스텐 가열식 가습기 끌리젠 6L vs 르젠 4L 비교</h3>
-            <p>의료용 SUS316 통스텐 분리 세척과 하루 8시간 월 예상 전기세 정리.</p>
-          </div>
-          <span class="g-cta">전기세·비교 보기 →</span>
-        </a>
-
-        <a class="guide-card" href="https://blog.naver.com/endy619/224507082820" target="_blank" rel="noopener">
-          <div>
-            <span class="g-pill">북해도 겨울여행</span>
-            <h3>12~1월 삿포로 3박4일 온천 패키지 2종 비교 (비에이·오타루)</h3>
-            <p>대한항공·모르온천·대게무제한 프리미엄 vs 138만 원대 5대 코스 완주.</p>
-          </div>
-          <span class="g-cta">일정 비교 보기 →</span>
         </a>
       </div>
 
       <div class="card" style="margin-top:14px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
         <div>
-          <div style="font-size:12px;font-weight:800;color:#b45309;">겨울 난방비 절약 보너스</div>
+          <div style="font-size:12px;font-weight:800;color:#b45309;">겨울 난방비 절약 보너스 · 쿠팡 파트너스</div>
           <div style="font-size:16px;font-weight:800;margin-top:2px;">보일러 3도 올리는 것보다 싼 무점착 3중 뽁뽁이 · 창문 단열 문풍지</div>
         </div>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -684,15 +751,29 @@
           <a href="https://link.coupang.com/a/jgCsRZ894m" target="_blank" rel="noopener" class="chip" style="text-decoration:none;display:inline-flex;align-items:center;">단열 문풍지 보기 →</a>
         </div>
       </div>
+
+      <div class="ftc-note">
+        ※ 연결된 블로그 글 내 제휴 링크는 <strong>네이버 쇼핑 커넥트</strong> 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받을 수 있습니다. 위 쿠팡 링크는 <strong>쿠팡 파트너스</strong> 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
+      </div>
+    </section>
+
+    <section class="cross-bar" aria-label="다른 무료 계산기 4종 바로가기">
+      <h2>다른 무료 계산기 4종 바로가기</h2>
+      <div class="cross-grid">
+        <a class="cross-link" href="https://hwankatarinabluu.github.io/winter-heating-2026/"><span>겨울 난방비·전기히터 누진세 계산기</span><span>→</span></a>
+        <a class="cross-link" href="https://hwankatarinabluu.github.io/appliance-energy-2026/"><span>가전 1등급 vs 3등급 10년 전기세 계산기</span><span>→</span></a>
+        <a class="cross-link" href="https://hwankatarinabluu.github.io/bulk-unit-price-2026/"><span>생활용품 묶음 실결제 단가 계산기</span><span>→</span></a>
+        <a class="cross-link" href="https://hwankatarinabluu.github.io/vacuum-tco-2026/"><span>청소기 5년 총유지비(TCO) 계산기</span><span>→</span></a>
+      </div>
     </section>
 
     <footer>
       <div>• 본 계산기는 2026년 귀속 세법 기준(신용카드 15%, 체크·현금영수증 30%, 전통시장·대중교통 40%, 자녀 수별 기본 한도 상향, 연금저축·IRP 합산 900만 원 세액공제)을 바탕으로 한 <strong>참고용 모의 계산</strong>입니다. 실제 환급액은 국세청 홈택스 간소화 서비스 및 개인별 기납부세액·기타 공제 항목에 따라 달라질 수 있습니다.</div>
-      <div>• 연결된 블로그 가이드 및 상품 링크에는 <strong>네이버 쇼핑 커넥트·여행 커넥트</strong> 및 <strong>쿠팡 파트너스</strong> 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</div>
+      <div>• <a href="https://hwankatarinabluu.github.io/" style="color:var(--primary);font-weight:700;text-decoration:none;">전체 무료 계산기 허브로 돌아가기</a></div>
     </footer>
   </div>
 
-  <div id="toast" class="toast">결과가 복사되었습니다.</div>
+  <div id="toast" class="toast" role="status" aria-live="polite">복사 완료! 카톡·스레드에 붙여넣기 하세요</div>
 
   <script>
     let childrenCount = 0;
@@ -857,23 +938,38 @@
       document.getElementById("actionList").innerHTML = actions.map(a => `<li>${a}</li>`).join("");
 
       lastSummary = [
-        "[2026 연말정산 막판 계산 결과]",
-        `- 총급여: ${salary.toLocaleString()}만 원 / 자녀: ${childrenCount}명 (기본한도 ${fmtMan(now.baseLimit)})`,
-        `- 25% 공제 문턱: ${fmtMan(now.threshold)} (${pct}% 달성)`,
-        `- 현재 카드 소득공제 예상: ${fmtMan(now.totalDed)}`,
-        `- 연금저축·IRP 현재 환급: ${fmtMan(currentPensionRefund)} (12/31 전 추가 가능: +${fmtMan(extraPensionRefund)})`,
-        `- 12월 전략: ${vTitle.textContent}`
+        `[2026 연말정산 10초 계산] 총급여 ${salary.toLocaleString()}만·자녀 ${childrenCount}명 → 카드 공제 ${fmtMan(now.totalDed)} (25% 문턱 ${pct}% 달성)`,
+        `연금저축·IRP 현재 환급 ${fmtMan(currentPensionRefund)} (12/31 전 추가 가능 +${fmtMan(extraPensionRefund)}) · ${vTitle.textContent}`,
+        `무료 계산기: https://hwankatarinabluu.github.io/yearend-tax-2026/`
       ].join("\n");
+    }
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.style.display = "block";
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => { t.style.display = "none"; }, 2400);
     }
 
     async function copySummary() {
       try {
         await navigator.clipboard.writeText(lastSummary);
-        const t = document.getElementById("toast");
-        t.style.display = "block";
-        setTimeout(() => { t.style.display = "none"; }, 2200);
+        showToast("복사 완료! 카톡·스레드에 붙여넣기 하세요");
       } catch {
-        alert(lastSummary);
+        const ta = document.createElement("textarea");
+        ta.value = lastSummary;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("복사 완료! 카톡·스레드에 붙여넣기 하세요");
+        } catch {
+          alert(lastSummary);
+        }
+        document.body.removeChild(ta);
       }
     }
 
